@@ -76,6 +76,9 @@
 - Work Done: Reviewed the AI gateway connection process and configured and tested NPC speaking styles and response behavior using tables
 - Next Step: Practice working with smart items and a procedural AI building generator
 
+### 2026-12-07
 
+- Work Done: Adjusted the ore scanner cooldown using JSON and analyzed building generation constraints.
+- Next Step: Practice AI-based building generation and response validation.
 
 
